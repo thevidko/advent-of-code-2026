@@ -1,0 +1,6 @@
+# AoC žádá nepublikovat vstupy ani zadání
+input.txt
+**/input.txt
+puzzle.md
+.env
+/bin/
